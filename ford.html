@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford</title>
+</head>
+<body>
+    <style>
+        /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #0b0f1a, #111827);
+    color: #e5e7eb;
+    padding: 30px;
+    text-align: center;
+}
+
+/* PARAGRAPH */
+p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    line-height: 1.7;
+    font-size: 17px;
+    color: #cbd5f5;
+}
+
+/* SECTION TITLE */
+h2 {
+    margin: 30px 0 20px;
+    color: #3b82f6; /* Ford blue */
+    font-size: 28px;
+}
+
+/* IMAGE GALLERY */
+img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin: 15px;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+/* Hover effect */
+img:hover {
+    transform: scale(1.05);
+}
+
+/* BUTTON CONTAINER */
+.buttons {
+    margin-top: 30px;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #3b82f6, #1e40af);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #1e40af, #0f172a);
+}
+
+/* RESPONSIVE GALLERY */
+@media (min-width: 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    img {
+        width: 45%;
+    }
+}
+    </style>
+    <p>Welcome to our exclusive Ford collection! At Everready Motors, we are proud to offer a wide range of vehicles from the iconic Ford brand. Whether you're looking for a rugged pickup truck, a stylish sedan, or a versatile SUV, our Ford collection has something for every driver.</p> 
+    <h2>Our Ford Models</h2>
+   
+
+
+    <img src="https://www.rizzaford.com/static/dealer-21184/Lineup-2410-Expedition.png">
+    <img src="https://www.rizzaford.com/static/dealer-21184/2308-Escape-Thumb.jpg">
+    
+
+    <div class="buttons">
+     <button onclick="window.location.href='index.html'">Back to Home</button>
+     </div>
+</body>
+</html>

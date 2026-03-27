@@ -1,0 +1,153 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #837b7b;
+    padding: 15px 30px;
+}
+
+.logo img {
+    width: 300px;
+    border-radius: 100%;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 25px;
+    transition: 0.3s;
+    float:inline-start
+}
+
+.nav-links a:hover {
+    color: #00aaff;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70')
+      no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero-title {
+    font-size: 55px;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Collections Section */
+.collections {
+    padding: 60px 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.collections-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.collection-body p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .nav-links a {
+        margin: 10px 0;
+    }
+}
+🔧 What was fixed:
+
+/*<--collection-->*/
+.explore {
+    padding: 50px 20px;
+    background: #f5f7fa;
+}
+
+.explore-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore-item1 {
+    text-align: center;
+}
+
+.button {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.button button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.button button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #0056b3, #003f7f);
+}
+
+/* Active (click) effect */
+.button button:active {
+    transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .button {
+        flex-direction: column;
+    }
+
+    .button button {
+        width: 100%;
+    }
+}

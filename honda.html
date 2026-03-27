@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford</title>
+</head>
+<body>
+    <style>
+        /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #111827, #0b0f1a);
+    color: #e5e7eb;
+    padding: 30px;
+    text-align: center;
+}
+
+/* PARAGRAPH */
+p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #cbd5f5;
+}
+
+/* IMAGE GALLERY */
+img {
+    width: 100%;
+    max-width: 400px;
+    margin: 15px;
+    border-radius: 12px;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+/* HOVER EFFECT */
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    cursor: pointer;
+}
+
+/* GRID LAYOUT */
+body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAKE PARAGRAPH FULL WIDTH */
+p {
+    flex-basis: 100%;
+}
+button{
+    display: block;
+    margin: 30px auto 0;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #c0c0c0, #808080);
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+button :hover{
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #808080, #404040);
+    color: white;
+
+}
+    </style>
+    <p>We offer a variety of hondas
+        that are capable of beating even german machines
+    </p>
+
+<img src="https://www.hondacarindia.com/web-data/models/carModelImage/city5thGeneration/City-Desktop.png">
+<img src="https://spn-sta.spinny.com/blog/20230620200249/Honda-Elevate-1-jpg.webp">
+<img src="https://di-uploads-pod14.dealerinspire.com/hondaeastcincy/uploads/2023/02/2302-Honda-Accord-Hybrid-Thumb.jpg">
+
+
+
+<button onclick="window.location.href='index.html'">Back home</button>
+
+</body>
+</html>
